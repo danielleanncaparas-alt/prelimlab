@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Dream Destination: Spain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="images/logo.webp" alt="My Dream Destination logo">
+  <h1>My Dream Destination</h1>
+  <p>Your passport’s favorite plot twist.</p>
+</div>
+
+<div class="nav">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<div class="main">
+  <div class="section" id="home">
+    <h2>Home</h2>
+    <p>Situated mostly on the Iberian Peninsula in southwestern Europe—along with the Balearic Islands, the Canary Islands, and the North African enclaves of Ceuta and Melilla—Spain is known for its diverse landscapes, regional cultures, historic architecture, and vibrant culinary traditions. From sunny Mediterranean coasts and Pyrenees mountain peaks to cities like Madrid, Barcelona, and Seville, it blends centuries-old heritage with modern European life.</p>
+    <img src="images/barcelona.jpg" alt="Sunset over Barcelona and Tibidabo">
+    <div class="welcome">
+      <p><strong>Bienvenidos to My Dream Destination: Spain!</strong></p>
+      <p>Ready to trade your everyday routine for sunlit plazas, unforgettable architecture, and tapas that turn into three-hour dinners? You’re in the right place. Whether you’re drawn to the whimsical towers of Barcelona, the lively streets of Madrid, the historic charm of Seville, or the golden shores of the Mediterranean, this space is dedicated to celebrating everything that makes Spain truly magical.</p>
+      <p>Take a look around, explore its rich history, and see why Spain is my dream destination.</p>
+    </div>
+  </div>
+
+  <div class="section" id="about">
+    <h2>About</h2>
+    <div class="article">
+      <h3>Location</h3>
+      <p>Spain</p>
+      <h3>A Brief History of Spain</h3>
+      <ul>
+        <li><strong>Early Peoples &amp; Roman Rule:</strong> Early inhabitants like the Iberians and Celts gave way to Roman conquest starting in the 2nd century BCE, leaving behind aqueducts, roads, and the Latin roots of Spanish.</li>
+        <li><strong>Islamic Rule &amp; the Reconquista:</strong> Beginning in 711 CE, much of the peninsula came under Moorish (Islamic) rule—fostering advances in art, science, and architecture—before Christian kingdoms gradually reclaimed territory over several centuries in the Reconquista.</li>
+        <li><strong>Unification &amp; Global Empire:</strong> The 1469 marriage of Ferdinand of Aragon and Isabella of Castile laid the groundwork for a unified Spain, which in 1492 completed the Reconquista and launched overseas voyages to the Americas, ushering in a vast global empire and a cultural Golden Age (Siglo de Oro).</li>
+        <li><strong>Modern Era &amp; Democracy:</strong> After Napoleonic occupation, loss of overseas colonies, and the devastating 1936–1939 Spanish Civil War followed by Francisco Franco's dictatorship, Spain transitioned smoothly to a parliamentary democracy and constitutional monarchy in the late 1970s, later joining the European Union and the Eurozone.</li>
+      </ul>
+      <h3>Why Spain Is My Dream Destination</h3>
+      <p>Spain has always felt like a place where life moves at the right pace. What draws me in most is how effortlessly it blends history, creativity, and everyday joy. You can spend the morning wandering past centuries-old architecture—like Antoni Gaudí’s surreal designs in Barcelona or the intricate courtyards of the Alhambra in Granada—and end the evening sharing plates of tapas in a lively plaza where dinner doesn't even start until late.</p>
+      <p>Beyond the landmarks, I love the variety packed into one country. From the energy of Madrid and the warm southern charm of Seville to sunny Mediterranean beaches and coastal towns, every region has its own personality, traditions, and flavors. Spain isn’t just a spot to check off a bucket list—it’s a place made for slowing down, exploring without a rush, and actually soaking in the moment.</p>
+    </div>
+  </div>
+
+  <div class="section" id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <div class="figure"><img src="images/seville.jpeg" alt="La Giralda tower in Seville"><div class="figcaption">Seville – La Giralda</div></div>
+      <div class="figure"><img src="images/madrid-gran-via.jpeg" alt="Gran Vía in Madrid"><div class="figcaption">Madrid – Gran Vía</div></div>
+      <div class="figure"><img src="images/madrid-street.jpg" alt="Historic street in Madrid"><div class="figcaption">Madrid – Historic Streets</div></div>
+      <div class="figure"><img src="images/barcelona.jpg" alt="Tibidabo at sunset, Barcelona"><div class="figcaption">Barcelona – Tibidabo at Sunset</div></div>
+      <div class="figure"><img src="images/san-sebastian.jpeg" alt="La Concha Bay, San Sebastián"><div class="figcaption">San Sebastián – La Concha Bay</div></div>
+      <div class="figure"><img src="images/altea.jpeg" alt="White village of Altea"><div class="figcaption">Altea – Whitewashed Old Town</div></div>
+    </div>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Drop a message here!</p>
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+      <div class="btns">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+      <p id="msg"></p>
+    </form>
+  </div>
+</div>
+
+<div class="footer">
+  <p>Danielle Ann C. Decipulo</p>
+  <p>CCS / 1st year</p>
+  <p>&copy; 2026 My Dream Destination. All rights reserved.</p>
+</div>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  document.getElementById('msg').textContent='Thank you! Your message has been sent.';
+  this.reset();
+});
+</script>
+</body>
+</html>
